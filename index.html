@@ -253,8 +253,8 @@ T.forEach(function(x){x.onclick=function(){T.forEach(function(y){var on=x===y;y.
 set((function(q){return q==='ko'||q==='ja'?q:'en'})(new URLSearchParams(location.search).get('lang')))})();
 </script><script>(function(){var s=[].slice.call(document.querySelectorAll('.sl')),d=[].slice.call(document.querySelectorAll('.dots button')),i=0,t;
 function go(n){i=(n+s.length)%s.length;s.forEach(function(e,k){e.classList.toggle('on',k==i)});d.forEach(function(e,k){e.setAttribute('aria-current',k==i)})}
-function run(){clearInterval(t);if(!matchMedia('(prefers-reduced-motion:reduce)').matches)t=setInterval(function(){go(i+1)},8000)}
-d.forEach(function(e,k){e.addEventListener('click',function(){go(k);run()})});go(0);setTimeout(run,3000)})();</script><dialog id="bd" aria-label="Brand"><button class="bx" type="button" aria-label="닫기 Close">✕</button><div id="bdc"></div><p class="st"><span class="ko">브랜드 페이지를 준비하고 있습니다</span><span class="en" lang="en">Brand page coming soon</span></p><p class="cta"><a href="#contact"><span class="ko">도매·협업 문의하기</span><span class="en" lang="en">Wholesale &amp; collaboration</span> →</a></p></dialog>
+function run(){clearInterval(t);t=setInterval(function(){go(i+1)},6000)}
+d.forEach(function(e,k){e.addEventListener('click',function(){go(k);run()})});go(0);setTimeout(run,1500)})();</script><dialog id="bd" aria-label="Brand"><button class="bx" type="button" aria-label="닫기 Close">✕</button><div id="bdc"></div><p class="st"><span class="ko">브랜드 페이지를 준비하고 있습니다</span><span class="en" lang="en">Brand page coming soon</span></p><p class="cta"><a href="#contact"><span class="ko">도매·협업 문의하기</span><span class="en" lang="en">Wholesale &amp; collaboration</span> →</a></p></dialog>
 <script>
 /* 브랜드 주소를 따옴표 안에 넣으면 카드가 그 주소로 바로 연결됩니다. 비워 두면 "준비 중" 안내가 열립니다. */
 var BRAND_LINKS={
